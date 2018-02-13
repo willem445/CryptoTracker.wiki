@@ -1,4 +1,3 @@
-# Trades Tab
 Use the trades feature to keep track of all of your cryptocurrency trades. The trades tab is the easiest way to import and calculate your current coin holdings, value, and profits. Trades can be added manually or imported from supported exchanges.
 
 ![alt text](https://i.imgur.com/wy7L8YS.png)
