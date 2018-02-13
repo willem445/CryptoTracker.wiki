@@ -4,6 +4,7 @@ Use the trades feature to keep track of all of your cryptocurrency trades. The t
 
 ### Importing Trades
 1. Select the desired exchange and click import.
+
 ![alt text](https://i.imgur.com/OT58DTA.png)
 
 2. Select one or more files of the same type (ie. you can select multiple Binance reports to import at once).
