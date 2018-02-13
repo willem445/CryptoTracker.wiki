@@ -53,4 +53,5 @@ Use the trades feature to keep track of all of your cryptocurrency trades. The t
 
 6. Repeat for each trade.
 
-
+### Exporting Trade Data
+-Coming Soon
