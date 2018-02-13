@@ -10,18 +10,25 @@ Use the trades feature to keep track of all of your cryptocurrency trades. The t
 2. Select one or more files of the same type (ie. you can select multiple Binance reports to import at once).
 
 3. If trades were imported successfully, the save button will appear. 
+
 ![alt text](https://i.imgur.com/deQtWO7.png)
 
 4. Pressing save will detect which coins are not being tracked. Select the coins that you would like to add to price tracking. Price tracking will track your coin holdings, profit, value, etc. 
+
 ![alt text](https://i.imgur.com/x7VKA5u.png)
 
 5. Repeat for each exchange generated report.
 
+#### Exchange Report Generation
+-Coming Soon
+
 ### Adding Trades Manually
 1. Select the coin you would like to import and press Add.
+
 ![alt text](https://i.imgur.com/LaW7Ms9.png)
 
 2. The Add Trade window will pop up. This is where you enter the data relating to your trade. 
+
 ![alt text](https://i.imgur.com/cIEIhxN.png)
     - Date: The date the trade occured, select this from the calender.
     - Time: The time the trade occured.
@@ -32,12 +39,15 @@ Use the trades feature to keep track of all of your cryptocurrency trades. The t
     - Price: The price of each coin in the currency used to purchase. (ie. 800 USD for 1 Ethereum).
     
 3. Review the data you entered and either cancel the transaction or confirm. Confirming will add the transaction to the data table. The confirm trade menu will calculate the total cost of your transaction in both the traded coin and in USD.
+
 ![alt text](https://i.imgur.com/MHXvmjk.png)
 
 4. If trades were added successfully, the save button will appear. 
+
 ![alt text](https://i.imgur.com/deQtWO7.png)
 
 5. Pressing save will detect which coins are not being tracked. Select the coins that you would like to add to price tracking. Price tracking will track your coin holdings, profit, value, etc. 
+
 ![alt text](https://i.imgur.com/x7VKA5u.png)
 
 6. Repeat for each trade.
